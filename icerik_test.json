@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 6,
+  "icerik_surumu": 7,
   "min_uygulama_build": 0,
   "kanal": "test",
   "paketler": [],
@@ -66,9 +66,9 @@
       30,
       60
     ],
-    "tanitim_acik": true,
-    "tanitim_kart_acik": true,
-    "tanitim_tam_ekran_acik": true,
+    "tanitim_acik": false,
+    "tanitim_kart_acik": false,
+    "tanitim_tam_ekran_acik": false,
     "tanitim_baslangic_bolum": 1,
     "tanitim_gunluk_en_cok": 10,
     "tanitim_tam_ekran_aralik": 1
