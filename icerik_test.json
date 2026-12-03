@@ -1,89 +1,96 @@
 {
- "bicim": 1,
- "icerik_surumu": 5,
- "min_uygulama_build": 0,
- "kanal": "test",
- "paketler": [],
- "ayarlar": {
-  "kolay_esikler": [
-   4,
-   6,
-   8,
-   10
-  ],
-  "kolay_puan_zor": 10,
-  "kolay_puan_ozel": 10,
-  "kolay_puan_normal": 5,
-  "kolay_tavan": 75,
-  "kolay_normal_en_cok": 2,
-  "gecis_ilk_bolum": 20,
-  "gecis_aralik": 5,
-  "gecis_en_az_sn": 180,
-  "reklam_guc_gunluk": 1,
-  "reklam_guc_reklam_sayisi": 2,
-  "reklam_devam_sn": 15,
-  "reklam_devam_kayip": 2,
-  "seri_acik": true,
-  "seri_acilis_bolum": 25,
-  "seri_onay_esik": 3,
-  "seri_dongu": 10,
-  "seri_odul_sn": 2.0,
-  "seri_odul": {
-   "3": {
-    "karistir": 1
-   },
-   "5": {
-    "dondur": 1
-   },
-   "7": {
-    "degnek": 1
-   },
-   "10": "sandik"
+  "bicim": 1,
+  "icerik_surumu": 6,
+  "min_uygulama_build": 0,
+  "kanal": "test",
+  "paketler": [],
+  "ayarlar": {
+    "kolay_esikler": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "kolay_puan_zor": 10,
+    "kolay_puan_ozel": 10,
+    "kolay_puan_normal": 5,
+    "kolay_tavan": 75,
+    "kolay_normal_en_cok": 2,
+    "gecis_ilk_bolum": 20,
+    "gecis_aralik": 5,
+    "gecis_en_az_sn": 180,
+    "reklam_guc_gunluk": 1,
+    "reklam_guc_reklam_sayisi": 2,
+    "reklam_devam_sn": 15,
+    "reklam_devam_kayip": 2,
+    "seri_acik": true,
+    "seri_acilis_bolum": 25,
+    "seri_onay_esik": 3,
+    "seri_dongu": 10,
+    "seri_odul_sn": 2.0,
+    "seri_odul": {
+      "3": {
+        "karistir": 1
+      },
+      "5": {
+        "dondur": 1
+      },
+      "7": {
+        "degnek": 1
+      },
+      "10": "sandik"
+    },
+    "seri_sandik": {
+      "can_dk": 60,
+      "karistir": 2,
+      "dondur": 2,
+      "degnek": 2,
+      "sure": 2,
+      "miknatis": 2,
+      "cekic": 2
+    },
+    "gunluk_can_dk": 20,
+    "etkinlik_acik": false,
+    "cok_zor_bolumler": [
+      46,
+      100,
+      154,
+      199,
+      253,
+      298
+    ],
+    "zor_uyari_sn": 1.2,
+    "puan_acik": true,
+    "puan_esikleri": [
+      4,
+      30,
+      60
+    ],
+    "tanitim_acik": true,
+    "tanitim_kart_acik": true,
+    "tanitim_tam_ekran_acik": true,
+    "tanitim_baslangic_bolum": 1,
+    "tanitim_gunluk_en_cok": 10,
+    "tanitim_tam_ekran_aralik": 1
   },
-  "seri_sandik": {
-   "can_dk": 60,
-   "karistir": 2,
-   "dondur": 2,
-   "degnek": 2,
-   "sure": 2,
-   "miknatis": 2,
-   "cekic": 2
-  },
-  "gunluk_can_dk": 20,
-  "etkinlik_acik": false,
-  "cok_zor_bolumler": [
-   46,
-   100,
-   154,
-   199,
-   253,
-   298
+  "tanitim": [
+    {
+      "dosya": "tanitim_pour_test_2026_12_c057dd04c9.json",
+      "sha256": "c057dd04c92bfd870c1c6870b40f3c0b61503fc9a7014519868cdb423c6e3362",
+      "boyut": 586
+    }
   ],
-  "zor_uyari_sn": 1.2,
-  "puan_acik": true,
-  "puan_esikleri": [
-   4,
-   30,
-   60
+  "oyunlarimiz": [
+    {
+      "dosya": "oyunlarimiz_1a63c52608.json",
+      "sha256": "1a63c526089715cec48bc46a335a987f13020cec0eea14088725a1d036bf500a",
+      "boyut": 2701
+    }
   ],
-  "tanitim_acik": true,
-  "tanitim_kart_acik": true,
-  "tanitim_tam_ekran_acik": true,
-  "tanitim_baslangic_bolum": 1,
-  "tanitim_gunluk_en_cok": 10,
-  "tanitim_tam_ekran_aralik": 1
- },
- "tanitim": [
-  {
-   "dosya": "tanitim_pour_test_2026_12_c057dd04c9.json",
-   "sha256": "c057dd04c92bfd870c1c6870b40f3c0b61503fc9a7014519868cdb423c6e3362",
-   "boyut": 586
-  }
- ],
- "test_kimlikleri": [
-  "S4czMuR1I3Tr3C13bOzffRIHN3z1",
-  "ZUsPOqfXEtX3bEifKIhPKLNtS443",
-  "cU4IO6RLzbYL4tvLmXX8zHLkoYG3",
-  "lkxzHpvtW4axU1lYuNa1yIJAvqS2"
- ]
+  "test_kimlikleri": [
+    "S4czMuR1I3Tr3C13bOzffRIHN3z1",
+    "ZUsPOqfXEtX3bEifKIhPKLNtS443",
+    "cU4IO6RLzbYL4tvLmXX8zHLkoYG3",
+    "lkxzHpvtW4axU1lYuNa1yIJAvqS2"
+  ]
 }
