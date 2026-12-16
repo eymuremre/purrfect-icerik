@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 8,
+  "icerik_surumu": 10,
   "min_uygulama_build": 0,
   "kanal": "test",
   "paketler": [],
@@ -71,7 +71,13 @@
     "tanitim_tam_ekran_acik": false,
     "tanitim_baslangic_bolum": 1,
     "tanitim_gunluk_en_cok": 10,
-    "tanitim_tam_ekran_aralik": 1
+    "tanitim_tam_ekran_aralik": 1,
+    "kis_yolu_acik": true,
+    "kis_yolu_bas": 1797438825,
+    "kis_yolu_bit": 1799096400,
+    "takvim_acik": true,
+    "takvim_bas": 20261216,
+    "takvim_gun": 13
   },
   "tanitim": [
     {
@@ -82,9 +88,9 @@
   ],
   "oyunlarimiz": [
     {
-      "dosya": "oyunlarimiz_1a63c52608.json",
-      "sha256": "1a63c526089715cec48bc46a335a987f13020cec0eea14088725a1d036bf500a",
-      "boyut": 2701
+      "dosya": "oyunlarimiz_78f02f9fdc.json",
+      "sha256": "78f02f9fdc610c7af4e6cd0a526d29cdf598f83dddec7227cffbc892fefdad6e",
+      "boyut": 3969
     }
   ],
   "test_kimlikleri": [
