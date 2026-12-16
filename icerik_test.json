@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 10,
+  "icerik_surumu": 11,
   "min_uygulama_build": 0,
   "kanal": "test",
   "paketler": [],
@@ -71,13 +71,7 @@
     "tanitim_tam_ekran_acik": false,
     "tanitim_baslangic_bolum": 1,
     "tanitim_gunluk_en_cok": 10,
-    "tanitim_tam_ekran_aralik": 1,
-    "kis_yolu_acik": true,
-    "kis_yolu_bas": 1797438825,
-    "kis_yolu_bit": 1799096400,
-    "takvim_acik": true,
-    "takvim_bas": 20261216,
-    "takvim_gun": 13
+    "tanitim_tam_ekran_aralik": 1
   },
   "tanitim": [
     {
