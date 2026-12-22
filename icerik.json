@@ -1,10 +1,11 @@
 {
  "bicim": 1,
- "icerik_surumu": 3,
+ "icerik_surumu": 4,
  "min_uygulama_build": 0,
  "kanal": "genel",
  "paketler": [],
  "ayarlar": {
+    "kis_yolu_acilis_bolum": 10,
   "kolay_esikler": [
    4,
    6,
