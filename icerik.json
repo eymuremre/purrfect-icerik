@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 4,
+ "icerik_surumu": 5,
  "min_uygulama_build": 0,
  "kanal": "genel",
  "paketler": [],
@@ -49,7 +49,7 @@
    "miknatis": 2,
    "cekic": 2
   },
-  "gunluk_can_dk": 20,
+  "gunluk_can_dk": 60,
   "etkinlik_acik": false,
   "cok_zor_bolumler": [
    46,
