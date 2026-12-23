@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 15,
+ "icerik_surumu": 16,
  "min_uygulama_build": 0,
  "kanal": "test",
  "paketler": [
@@ -49,6 +49,12 @@
   }
  ],
  "ayarlar": {
+  "reklam_devam_gunluk": 30,
+  "reklam_devam_deneme": 2,
+  "reklam_devam_sn2": 10,
+  "reklam_para_gunluk": 10,
+  "zor_reklam_guc_gunluk": 5,
+  "gecis_odullu_sonrasi_sn": 60,
   "kis_yolu_acilis_bolum": 10,
   "kolay_esikler": [
    4,
@@ -64,7 +70,7 @@
   "gecis_ilk_bolum": 10,
   "gecis_aralik": 2,
   "gecis_en_az_sn": 90,
-  "reklam_guc_gunluk": 5,
+  "reklam_guc_gunluk": 10,
   "reklam_guc_reklam_sayisi": 2,
   "reklam_devam_sn": 20,
   "reklam_devam_kayip": 0,
