@@ -1,97 +1,155 @@
 {
-  "bicim": 1,
-  "icerik_surumu": 14,
-  "min_uygulama_build": 0,
-  "kanal": "test",
-  "paketler": [],
-  "ayarlar": {
-    "kis_yolu_acilis_bolum": 10,
-    "kolay_esikler": [
-      4,
-      6,
-      8,
-      10
-    ],
-    "kolay_puan_zor": 10,
-    "kolay_puan_ozel": 10,
-    "kolay_puan_normal": 5,
-    "kolay_tavan": 75,
-    "kolay_normal_en_cok": 2,
-    "gecis_ilk_bolum": 10,
-    "gecis_aralik": 2,
-    "gecis_en_az_sn": 90,
-    "reklam_guc_gunluk": 5,
-    "reklam_guc_reklam_sayisi": 2,
-    "reklam_devam_sn": 20,
-    "reklam_devam_kayip": 0,
-    "seri_acik": true,
-    "seri_acilis_bolum": 5,
-    "seri_onay_esik": 3,
-    "seri_dongu": 10,
-    "seri_odul_sn": 2.0,
-    "seri_odul": {
-      "3": {
-        "karistir": 1
-      },
-      "5": {
-        "dondur": 1
-      },
-      "7": {
-        "degnek": 1
-      },
-      "10": "sandik"
-    },
-    "seri_sandik": {
-      "can_dk": 60,
-      "karistir": 2,
-      "dondur": 2,
-      "degnek": 2,
-      "sure": 2,
-      "miknatis": 2,
-      "cekic": 2
-    },
-    "gunluk_can_dk": 60,
-    "etkinlik_acik": false,
-    "cok_zor_bolumler": [
-      46,
-      100,
-      154,
-      199,
-      253,
-      298
-    ],
-    "zor_uyari_sn": 1.2,
-    "puan_acik": true,
-    "puan_esikleri": [
-      4,
-      30,
-      60
-    ],
-    "tanitim_acik": false,
-    "tanitim_kart_acik": false,
-    "tanitim_tam_ekran_acik": false,
-    "tanitim_baslangic_bolum": 1,
-    "tanitim_gunluk_en_cok": 10,
-    "tanitim_tam_ekran_aralik": 1
+ "bicim": 1,
+ "icerik_surumu": 15,
+ "min_uygulama_build": 0,
+ "kanal": "test",
+ "paketler": [
+  {
+   "ad": "bolumler_0601_0700",
+   "dosya": "bolumler_0601_0700_ff79233a42.json",
+   "sha256": "ff79233a4297fd28853dbf669e57c99bce2246e8f4248d43337088d9d43d18df",
+   "boyut": 251660,
+   "tur": "bolumler",
+   "ilk": 601,
+   "son": 700
   },
-  "tanitim": [
-    {
-      "dosya": "tanitim_pour_test_2026_12_c057dd04c9.json",
-      "sha256": "c057dd04c92bfd870c1c6870b40f3c0b61503fc9a7014519868cdb423c6e3362",
-      "boyut": 586
-    }
+  {
+   "ad": "bolumler_0701_0800",
+   "dosya": "bolumler_0701_0800_e89c8964a4.json",
+   "sha256": "e89c8964a4eff17d072112482cac61d912fda9d561966f9a7da7e4d745f8d3dc",
+   "boyut": 249595,
+   "tur": "bolumler",
+   "ilk": 701,
+   "son": 800
+  },
+  {
+   "ad": "bolumler_0801_0900",
+   "dosya": "bolumler_0801_0900_6235c1cee2.json",
+   "sha256": "6235c1cee25b3de49321e551e69282babca221c25753f4f7f9111d2c9e7872ce",
+   "boyut": 250526,
+   "tur": "bolumler",
+   "ilk": 801,
+   "son": 900
+  },
+  {
+   "ad": "bolumler_0901_1000",
+   "dosya": "bolumler_0901_1000_09b74059c0.json",
+   "sha256": "09b74059c05b83a8c23846edd8d04279d07978bf48ee74bec9664af141fc1fe8",
+   "boyut": 251181,
+   "tur": "bolumler",
+   "ilk": 901,
+   "son": 1000
+  },
+  {
+   "ad": "kolaylastirma",
+   "dosya": "kolaylastirma_37d461e52f.json",
+   "sha256": "37d461e52f527587feb97f85f9c199c33e212d6d45ebf09b0606ba643a92a925",
+   "boyut": 30881,
+   "tur": "kolaylastirma"
+  }
+ ],
+ "ayarlar": {
+  "kis_yolu_acilis_bolum": 10,
+  "kolay_esikler": [
+   4,
+   6,
+   8,
+   10
   ],
-  "oyunlarimiz": [
-    {
-      "dosya": "oyunlarimiz_78f02f9fdc.json",
-      "sha256": "78f02f9fdc610c7af4e6cd0a526d29cdf598f83dddec7227cffbc892fefdad6e",
-      "boyut": 3969
-    }
+  "kolay_puan_zor": 10,
+  "kolay_puan_ozel": 10,
+  "kolay_puan_normal": 5,
+  "kolay_tavan": 75,
+  "kolay_normal_en_cok": 2,
+  "gecis_ilk_bolum": 10,
+  "gecis_aralik": 2,
+  "gecis_en_az_sn": 90,
+  "reklam_guc_gunluk": 5,
+  "reklam_guc_reklam_sayisi": 2,
+  "reklam_devam_sn": 20,
+  "reklam_devam_kayip": 0,
+  "seri_acik": true,
+  "seri_acilis_bolum": 5,
+  "seri_onay_esik": 3,
+  "seri_dongu": 10,
+  "seri_odul_sn": 2.0,
+  "seri_odul": {
+   "3": {
+    "karistir": 1
+   },
+   "5": {
+    "dondur": 1
+   },
+   "7": {
+    "degnek": 1
+   },
+   "10": "sandik"
+  },
+  "seri_sandik": {
+   "can_dk": 60,
+   "karistir": 2,
+   "dondur": 2,
+   "degnek": 2,
+   "sure": 2,
+   "miknatis": 2,
+   "cekic": 2
+  },
+  "gunluk_can_dk": 60,
+  "etkinlik_acik": false,
+  "cok_zor_bolumler": [
+   46,
+   100,
+   154,
+   199,
+   253,
+   298,
+   352,
+   397,
+   451,
+   496,
+   550,
+   595,
+   649,
+   703,
+   748,
+   802,
+   847,
+   901,
+   946,
+   1000
   ],
-  "test_kimlikleri": [
-    "S4czMuR1I3Tr3C13bOzffRIHN3z1",
-    "ZUsPOqfXEtX3bEifKIhPKLNtS443",
-    "cU4IO6RLzbYL4tvLmXX8zHLkoYG3",
-    "lkxzHpvtW4axU1lYuNa1yIJAvqS2"
-  ]
+  "zor_uyari_sn": 1.2,
+  "puan_acik": true,
+  "puan_esikleri": [
+   4,
+   30,
+   60
+  ],
+  "tanitim_acik": false,
+  "tanitim_kart_acik": false,
+  "tanitim_tam_ekran_acik": false,
+  "tanitim_baslangic_bolum": 1,
+  "tanitim_gunluk_en_cok": 10,
+  "tanitim_tam_ekran_aralik": 1
+ },
+ "tanitim": [
+  {
+   "dosya": "tanitim_pour_test_2026_12_c057dd04c9.json",
+   "sha256": "c057dd04c92bfd870c1c6870b40f3c0b61503fc9a7014519868cdb423c6e3362",
+   "boyut": 586
+  }
+ ],
+ "oyunlarimiz": [
+  {
+   "dosya": "oyunlarimiz_78f02f9fdc.json",
+   "sha256": "78f02f9fdc610c7af4e6cd0a526d29cdf598f83dddec7227cffbc892fefdad6e",
+   "boyut": 3969
+  }
+ ],
+ "test_kimlikleri": [
+  "S4czMuR1I3Tr3C13bOzffRIHN3z1",
+  "ZUsPOqfXEtX3bEifKIhPKLNtS443",
+  "cU4IO6RLzbYL4tvLmXX8zHLkoYG3",
+  "lkxzHpvtW4axU1lYuNa1yIJAvqS2"
+ ]
 }
