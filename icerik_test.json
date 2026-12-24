@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 16,
+ "icerik_surumu": 17,
  "min_uygulama_build": 0,
  "kanal": "test",
  "paketler": [
@@ -41,10 +41,100 @@
    "son": 1000
   },
   {
+   "ad": "bolumler_1001_1100",
+   "dosya": "bolumler_1001_1100_6a4ee2f8de.json",
+   "sha256": "6a4ee2f8de1e540a051a5dcef1cb7d8dd6c8caa9dc603fa4381771791def1576",
+   "boyut": 254664,
+   "tur": "bolumler",
+   "ilk": 1001,
+   "son": 1100
+  },
+  {
+   "ad": "bolumler_1101_1200",
+   "dosya": "bolumler_1101_1200_c0c612a24f.json",
+   "sha256": "c0c612a24fc5f2e53e3626baf2b0d7d7a60c999107a01737b92cf150c13fc5cb",
+   "boyut": 251709,
+   "tur": "bolumler",
+   "ilk": 1101,
+   "son": 1200
+  },
+  {
+   "ad": "bolumler_1201_1300",
+   "dosya": "bolumler_1201_1300_ff85a0b0a6.json",
+   "sha256": "ff85a0b0a6adcd9f85347e2ba8b831462bfcf036725a07654489b0a42f069baa",
+   "boyut": 251666,
+   "tur": "bolumler",
+   "ilk": 1201,
+   "son": 1300
+  },
+  {
+   "ad": "bolumler_1301_1400",
+   "dosya": "bolumler_1301_1400_ab2e1fdfe4.json",
+   "sha256": "ab2e1fdfe4198ef7360e027818c5aa253910fc034e5da96fd3490a987403d653",
+   "boyut": 251336,
+   "tur": "bolumler",
+   "ilk": 1301,
+   "son": 1400
+  },
+  {
+   "ad": "bolumler_1401_1500",
+   "dosya": "bolumler_1401_1500_d49d4c4e58.json",
+   "sha256": "d49d4c4e58a9323fb1afd87f85c193257dfea5b1add56bcf93d0e071dbdda081",
+   "boyut": 252797,
+   "tur": "bolumler",
+   "ilk": 1401,
+   "son": 1500
+  },
+  {
+   "ad": "bolumler_1501_1600",
+   "dosya": "bolumler_1501_1600_8d27b70064.json",
+   "sha256": "8d27b70064b5362d0688201f829b2f415dff4eb55d5c2baf0e1c92d9e6c33b57",
+   "boyut": 251456,
+   "tur": "bolumler",
+   "ilk": 1501,
+   "son": 1600
+  },
+  {
+   "ad": "bolumler_1601_1700",
+   "dosya": "bolumler_1601_1700_9ff030067c.json",
+   "sha256": "9ff030067c7582a3b955090d3b22ef5d96ccec771947af33aa204a17fe4081cf",
+   "boyut": 251644,
+   "tur": "bolumler",
+   "ilk": 1601,
+   "son": 1700
+  },
+  {
+   "ad": "bolumler_1701_1800",
+   "dosya": "bolumler_1701_1800_b9d2eeb37e.json",
+   "sha256": "b9d2eeb37e06fee1696e5f5fc175286ee7a1bdeea5580c222eb89623952f12d9",
+   "boyut": 253804,
+   "tur": "bolumler",
+   "ilk": 1701,
+   "son": 1800
+  },
+  {
+   "ad": "bolumler_1801_1900",
+   "dosya": "bolumler_1801_1900_f10ab512b6.json",
+   "sha256": "f10ab512b6373e19eae41ae2be7573fe1a0b5a3f510dd98cb5d321341962f478",
+   "boyut": 252800,
+   "tur": "bolumler",
+   "ilk": 1801,
+   "son": 1900
+  },
+  {
+   "ad": "bolumler_1901_2000",
+   "dosya": "bolumler_1901_2000_11bd1a3bf0.json",
+   "sha256": "11bd1a3bf077c4fcc3acd43afad161c3d210e49b85bae06aab5af693d5823b59",
+   "boyut": 256036,
+   "tur": "bolumler",
+   "ilk": 1901,
+   "son": 2000
+  },
+  {
    "ad": "kolaylastirma",
-   "dosya": "kolaylastirma_37d461e52f.json",
-   "sha256": "37d461e52f527587feb97f85f9c199c33e212d6d45ebf09b0606ba643a92a925",
-   "boyut": 30881,
+   "dosya": "kolaylastirma_f8480ab653.json",
+   "sha256": "f8480ab653e8e8a74be567f4336bbbebfb472f2108cdd628fb93e03e996e0c77",
+   "boyut": 58346,
    "tur": "kolaylastirma"
   }
  ],
@@ -122,7 +212,27 @@
    847,
    901,
    946,
-   1000
+   1000,
+   1054,
+   1099,
+   1153,
+   1198,
+   1252,
+   1297,
+   1351,
+   1396,
+   1450,
+   1504,
+   1549,
+   1603,
+   1648,
+   1702,
+   1747,
+   1801,
+   1846,
+   1900,
+   1954,
+   1999
   ],
   "zor_uyari_sn": 1.2,
   "puan_acik": true,
