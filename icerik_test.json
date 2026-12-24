@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 19,
+ "icerik_surumu": 20,
  "min_uygulama_build": 0,
  "kanal": "test",
  "paketler": [
@@ -250,7 +250,8 @@
   "kis_yolu_bit": 1799614800,
   "kumbara_acilis_bolum": 1,
   "kumbara_bolum_para": 1000,
-  "kumbara_min": 1000
+  "kumbara_min": 1000,
+  "yaris_gun": 4
  },
  "tanitim": [
   {
