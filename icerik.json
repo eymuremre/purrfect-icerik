@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 8,
+  "icerik_surumu": 9,
   "min_uygulama_build": 0,
   "kanal": "genel",
   "paketler": [
@@ -161,7 +161,7 @@
     "gecis_aralik": 2,
     "gecis_en_az_sn": 90,
     "reklam_guc_gunluk": 10,
-    "reklam_guc_reklam_sayisi": 2,
+    "reklam_guc_reklam_sayisi": 1,
     "reklam_devam_sn": 20,
     "reklam_devam_kayip": 0,
     "seri_acik": true,
