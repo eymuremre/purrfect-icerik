@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 11,
+  "icerik_surumu": 12,
   "min_uygulama_build": 0,
   "kanal": "genel",
   "paketler": [
@@ -247,10 +247,10 @@
     "tanitim_gunluk_en_cok": 2,
     "tanitim_tam_ekran_aralik": 3,
     "kis_yolu_bit": 1799614800,
-    "kumbara_acilis_bolum": 1,
-    "kumbara_bolum_para": 1000,
-    "kumbara_min": 1000,
-    "yaris_gun": 4
+    "kumbara_acilis_bolum": 20,
+    "kumbara_bolum_para": 60,
+    "kumbara_min": 1500,
+    "yaris_gun": 5
   },
   "oyunlarimiz": [
     {
