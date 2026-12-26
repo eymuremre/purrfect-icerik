@@ -1,6 +1,6 @@
 {
   "bicim": 1,
-  "icerik_surumu": 12,
+  "icerik_surumu": 13,
   "min_uygulama_build": 0,
   "kanal": "genel",
   "paketler": [
@@ -254,9 +254,9 @@
   },
   "oyunlarimiz": [
     {
-      "dosya": "oyunlarimiz_78f02f9fdc.json",
-      "sha256": "78f02f9fdc610c7af4e6cd0a526d29cdf598f83dddec7227cffbc892fefdad6e",
-      "boyut": 3969
+      "dosya": "oyunlarimiz_aff4ac979a.json",
+      "sha256": "aff4ac979a6758947bcbe0c90982c41f1422024279e85fb12c427ea95f9a57ab",
+      "boyut": 6630
     }
   ]
 }
